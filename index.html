@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tränings & Hälsodagbok</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏋️ Tränings & Hälsodagbok</h1>
+    </header>
+
+    <main>
+
+        <!-- Lägg till träningspass -->
+        <section class="card">
+            <h2>Lägg till träningspass</h2>
+
+            <input type="text" id="exercise" placeholder="Övning">
+            <input type="number" id="duration" placeholder="Minuter">
+            <input type="number" id="calories" placeholder="Kalorier">
+
+            <button onclick="addWorkout()">Lägg till</button>
+        </section>
+
+        <!-- Hälsa -->
+        <section class="card">
+            <h2>Hälsa</h2>
+
+            <input type="number" id="water" placeholder="Liter vatten">
+            <button onclick="saveWater()">Spara vatten</button>
+
+            <h3>BMI Kalkylator</h3>
+
+            <input type="number" id="weight" placeholder="Vikt (kg)">
+            <input type="number" id="height" placeholder="Längd (cm)">
+
+            <button onclick="calculateBMI()">Beräkna BMI</button>
+
+            <p id="bmiResult"></p>
+        </section>
+
+        <!-- Mål -->
+        <section class="card">
+            <h2>Mål</h2>
+
+            <input type="text" id="goalInput" placeholder="Skriv ditt mål">
+            <button onclick="saveGoal()">Spara mål</button>
+
+            <p id="goalText"></p>
+        </section>
+
+        <!-- Statistik -->
+        <section class="card">
+            <h2>Statistik</h2>
+
+            <p id="totalWorkouts">Antal pass: 0</p>
+            <p id="totalCalories">Totala kalorier: 0</p>
+            <p id="waterResult">Vatten idag: 0 L</p>
+        </section>
+
+        <!-- Lista -->
+        <section class="card">
+            <h2>Dina träningspass</h2>
+
+            <ul id="workoutList"></ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
